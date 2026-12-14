@@ -1,8 +1,8 @@
 class Brief < Formula
   desc "Brief - Your Product Navigator, in the terminal"
   homepage "https://briefhq.ai"
-  url "https://registry.npmjs.org/@briefhq/cli/-/cli-0.1.40.tgz"
-  sha256 "f3338a490f32295d693ee9e5f2ea39ad8d3b8b771a24e998f13f77e5357e9e57"
+  url "https://registry.npmjs.org/@briefhq/cli/-/cli-0.1.74.tgz"
+  sha256 "f94295394aeabb95791e525ed04bbfe9a2250768b8645b9b740b53d3b0fab79e"
   license "MIT"
 
   depends_on "node"
